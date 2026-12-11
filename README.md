@@ -1,16 +1,12 @@
 <div align="center">
+  <img src="./banner.svg" alt="Harjit Singh Bhadauriya — Software Engineer Banner" width="100%" />
 
-# Harjit Singh Bhadauriya
+  <br /><br />
 
-**Software Engineer · Full-Stack & AI/ML Developer**
-
-`Java / Spring Boot` · `React / Node.js / TypeScript` · `Applied AI, LLMs & Data Science`
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-harjit-singh.onrender.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harjitsinghbhadauriya)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nonehxrry)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harjitbhadauriya0610@gmail.com)
-
+  [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-harjit-singh.onrender.com/)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harjitsinghbhadauriya)
+  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nonehxrry)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harjitbhadauriya0610@gmail.com)
 </div>
 
 ---
